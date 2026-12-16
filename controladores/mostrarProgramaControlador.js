@@ -10,7 +10,9 @@ para obtener los datos de la base de datos y enviarlos al frontend en formato Js
 const mostrarPrograma = (req, res) =>{
 	obtenerPrograma((err, resultados)=>{
 		if(err){
-			return res.status(500).json({error: 'Hubo un error al obtener ls datos del programa'});
+			console.error('❌ Error real en obtenerPrograma:', err);
+			return res.status(500).json({error: 'Hubo un error al obtener los datos del programa', detalle: err.message});
+
 		}
 		/*De no existir error se renderiza los resultados en formato json para ser mostrados en el frontend.*/
 		res.json(resultados);

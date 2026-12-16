@@ -12,7 +12,11 @@ const pool = mysql.createPool({
   port: process.env.MYSQLPORT,
   waitForConnections: true,  // El pool esperará si todas las conexiones están en uso.
   connectionLimit: 10,       // Número máximo de conexiones simultáneas.
-  queueLimit: 0              // Las peticiones no serán puestas en cola.
+  queueLimit: 0,            // Las peticiones no serán puestas en cola.
+    ssl: {
+    minVersion: 'TLSv1.2',
+    rejectUnauthorized: true
+  }
 });
 
 // ✅ Exportamos el pool para que sea usado en toda la aplicación
