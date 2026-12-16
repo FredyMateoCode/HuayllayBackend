@@ -23,7 +23,13 @@ const mostrarUsuariosRuta = require ('./rutas/mostrarUsuariosRuta.js');//(DATOS)
 
 /*-------------------- SECCIÓN DE PRUEBA - IMPORTACIONES - INICIO---------->>>>>>>>>>>>>>>>>>>>>>>>>>>>*/
 /**/
-const mostrarProgramaRuta = require ('./rutas/mostrarProgramaRuta.js');//(DATOS)}
+const mostrarProgramaRuta = require ('./rutas/mostrarProgramaRuta.js');//(DATOS)
+const mostrarMagistralRuta = require ('./rutas/mostrarMagistralRuta.js');//(DATOS)
+const mostrarSudanRuta = require ('./rutas/mostrarSudanRuta.js');//(DATOS)
+const mostrarDevotoRuta = require ('./rutas/mostrarDevotoRuta.js');
+
+
+/* Rutas servidas Comprobadas- Inicio*/
 /*-------------------- SECCIÓN DE PRUEBA - IMPORTACIONES - FIN <<<<<<<<<<<<<<<<<<<<<-----------------*/
 
 
@@ -36,6 +42,9 @@ app.use('/mostrarUsuarios', mostrarUsuariosRuta); //localhost:4001/mostrarUsuari
 /*------ INICIO SECCIÓN DE PRUEBAS - USO DE RUTAS Y OTROS ------------------------------------->>>>>>>>>>>>>>*/
 /**/
 app.use('/mostrarPrograma', mostrarProgramaRuta); //localhost:4001/mostrarPrograma/programaHuayllay-(DATOS)
+app.use('/mostrarMagistral', mostrarMagistralRuta); //localhost:4001/mostrarMagistral/magistralHuayllay
+app.use('/mostrarSudan', mostrarSudanRuta); //localhost:4001/mostrarSudan/sudanHuayllay
+app.use('/mostrarDevoto', mostrarDevotoRuta); //localhost:4001/mostrarDevoto/devotoHuayllay
 /*------ FIN SECCIÓN DE PRUEBAS - USO DE RUTAS Y OTROS <<<<<<<<<<<<<<<---------------------------------------*/
 
 
