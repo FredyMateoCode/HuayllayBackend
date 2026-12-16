@@ -15,7 +15,7 @@ const pool = mysql.createPool({
   queueLimit: 0,            // Las peticiones no serán puestas en cola.
     ssl: {
     minVersion: 'TLSv1.2',
-    rejectUnauthorized: true
+    rejectUnauthorized: false
   }
 });
 
