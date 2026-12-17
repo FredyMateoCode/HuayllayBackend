@@ -5,7 +5,7 @@ const pool = require('../configuracion/conexion.js');
 * Cambia la forma en que se ejecuta la consulta para usar el pool
 */
 const obtenerPrograma = (callback) => {
-	const consulta = 'SELECT * FROM actividades';
+	const consulta = 'SELECT * FROM vw_programa_general';
 	
 	// ⚠️ 1. Obtiene una conexión del pool
 	pool.getConnection((err, connection) => {
