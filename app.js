@@ -27,6 +27,7 @@ const mostrarProgramaRuta = require ('./rutas/mostrarProgramaRuta.js');//(DATOS)
 const mostrarMagistralRuta = require ('./rutas/mostrarMagistralRuta.js');//(DATOS)
 const mostrarSudanRuta = require ('./rutas/mostrarSudanRuta.js');//(DATOS)
 const mostrarDevotoRuta = require ('./rutas/mostrarDevotoRuta.js');
+const mostrarServiciosRuta = require ('./rutas/mostrarServiciosRuta.js');
 
 
 /* Rutas servidas Comprobadas- Inicio*/
@@ -45,6 +46,7 @@ app.use('/mostrarPrograma', mostrarProgramaRuta); //localhost:4001/mostrarProgra
 app.use('/mostrarMagistral', mostrarMagistralRuta); //localhost:4001/mostrarMagistral/magistralHuayllay
 app.use('/mostrarSudan', mostrarSudanRuta); //localhost:4001/mostrarSudan/sudanHuayllay
 app.use('/mostrarDevoto', mostrarDevotoRuta); //localhost:4001/mostrarDevoto/devotoHuayllay
+app.use('/mostrarServicios', mostrarServiciosRuta); //localhost:4001/mostrarServicios/serviciosHuayllay
 /*------ FIN SECCIÓN DE PRUEBAS - USO DE RUTAS Y OTROS <<<<<<<<<<<<<<<---------------------------------------*/
 
 
